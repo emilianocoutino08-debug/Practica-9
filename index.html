@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Práctica 10</title>
+  <link rel="stylesheet" href="Bootstrap/bootstrap.min.css">  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul class="nav bg-dark p-3">
+        <li class="nav-item">
+          <a class="nav-link text-white active" href="#">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#">Nosotros</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#">Galería</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#">Contacto</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <article>
+    <div class="container mt-4">
+      <h1>Mi Página con Bootstrap</h1>
+      <p>
+        Bootstrap es un framework de código abierto para desarrollar con HTML, CSS y JS. 
+        Fue creado por Mark Otto y Jacob Thornton en Twitter como una herramienta interna 
+        para fomentar la coherencia entre las herramientas internas. Fue lanzado como un 
+        proyecto de código abierto en agosto de 2011 en GitHub y desde entonces se ha 
+        convertido en uno de los proyectos de código abierto más populares en GitHub.
+      </p>
+
+      <!-- TABLA CON IMÁGENES -->
+      <table class="table table-striped table-hover text-center">
+        <thead class="table-dark">
+          <tr>
+            <th>#</th>
+            <th>Imagen</th>
+            <th>Nombre</th>
+            <th>Paterno</th>
+            <th>Materno</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>1</th>
+            <td><img src="img\emiliano.jfif" alt="Emiliano" class="rounded-circle" width="60" height="60"></td>
+            <td>Emiliano</td>
+            <td>Coutiño</td>
+            <td>Wleschower</td>
+          </tr>
+          <tr>
+            <th>2</th>
+            <td><img src="img\pato.jfif" alt="Luis" class="rounded-circle" width="60" height="60"></td>
+            <td>Luis Patricio</td>
+            <td>Cortez</td>
+            <td>Palacios</td>
+          </tr>
+          <tr>
+            <th>3</th>
+            <td><img src="img\david.jfif" alt="David" class="rounded-circle" width="60" height="60"></td>
+            <td>David Alejandro</td>
+            <td>Ruiz</td>
+            <td>Gómez</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </article>
+
+  <footer class="bg-dark text-white mt-5">
+    <div class="container py-4">
+      <div class="row">
+        <div class="col-md-4">
+          <h5>Acerca de</h5>
+          <p>Este sitio fue desarrollado como práctica de Programación Web utilizando Bootstrap.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Enlaces útiles</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-white">Inicio</a></li>
+            <li><a href="#" class="text-white">Nosotros</a></li>
+            <li><a href="#" class="text-white">Galería</a></li>
+            <li><a href="#" class="text-white">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>Contacto</h5>
+          <p>Email: ejemploemi18@correo.com</p>
+          <p>Tel: +52 961 123 4567</p>
+        </div>
+      </div>
+      <div class="text-center mt-3">
+        <p class="mb-0">© 2025 Mi Página con Bootstrap - Emiliano Coutiño Wleschower</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
